@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# nunca publiques datos de salud (crudos ni derivados personales)
+data/health/
+data/raw/
+data/processed/
+reports/figures/
+*.zip
+*.xml
